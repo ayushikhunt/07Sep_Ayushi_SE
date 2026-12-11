@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Enquiry</title>
+</head>
+<body>
+   <form>
+   <header><h1>Enquiry Form</h1></header>
+   <a href="faculty.html">Faculty</a><br>
+   <br>
+   Student Name:<br> 
+   <input type="text" minlength="3" required><br><br>
+   Email:<br>
+   <input type="email" required><br><br>
+   Parent phone:<br>
+   <input type="tel" pattern="[0-9]{10}" title="Enter exactly 10 digits" required><br><br>
+   Age: <br>
+   <input type="number" min="5" max="18" required><br><br>
+   Subject:
+   <select required>
+      <option value="">Choose a subject</option>
+      <option value="Gujarati">Gujarati</option>
+      <option value="Hindi">Hindi</option>
+      <option value="English">English</option>
+      <option value="Science">Science</option>
+      <option value="Maths">Maths</option>
+   </select><br><br>
+   Mode:
+   <input type="radio" name="mode">Online
+   <input type="radio" name="mode">Offline
+   <br><br>
+   Message:<br>
+   <textarea roe="4" cols="40"></textarea><br><br>
+   <button>Submit</button>
+   <input type="reset">
+   <footer>Form End.</footer>
+   </form>
+</body>
+</html>

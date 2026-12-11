@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Stay Finder</title>
+   <link rel="stylesheet" href="custom.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+
+   <style>
+    .listing {
+        border: 1px solid black;
+        padding: 8px;
+    }
+    .top-band {
+    background-color: purple;
+    color: white;
+    padding: 20px;
+   }
+   .form-label {
+    text-align: left;
+    display: block;
+   }
+   </style>
+</head>
+<body>
+    <!-- Navbar Start -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">StayFinder</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="listing.html">Listings</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Navbar End -->
+
+
+    <!-- Welcome Section Start -->
+
+    <div class="container py-4">
+
+        <h1 class="display-4 fw-bold text-center text-dark">
+            Welcome to StayFinder
+        </h1>
+
+        <p class="text-muted text-center">
+            StayFinder helps students and working professionals
+            find comfortable and affordable PG accommodations
+            in different cities. Users can explore available rooms
+            and choose a suitable place according to their budget.
+        </p>
+
+    </div>
+
+    <!-- Welcome Section End -->
+
+
+    <!-- Carousel Start -->
+
+    <div class="container">
+
+        <div id="pgCarousel" class="carousel slide mb-3">
+
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#pgCarousel"
+                    data-bs-slide-to="0" class="active"></button>
+
+                <button type="button" data-bs-target="#pgCarousel"
+                    data-bs-slide-to="1"></button>
+
+                <button type="button" data-bs-target="#pgCarousel"
+                    data-bs-slide-to="2"></button>
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <img src="slide-1.jpg" class="d-block w-100" alt="PG Room">
+
+                    <div class="carousel-caption">
+                        <h5>Comfortable PG Rooms</h5>
+                        <p>Find comfortable rooms for your stay.</p>
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <img src="slide-2.jpg" class="d-block w-100" alt="PG Interior">
+
+                    <div class="carousel-caption">
+                        <h5>Affordable Accommodation</h5>
+                        <p>Choose a PG according to your budget.</p>
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <img src="slide-3.jpg" class="d-block w-100" alt="PG Living Area">
+
+                    <div class="carousel-caption">
+                        <h5>Your Perfect Stay</h5>
+                        <p>Explore PG rooms in different cities.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                data-bs-target="#pgCarousel" data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                data-bs-target="#pgCarousel" data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Carousel End -->
+
+
+    <!-- Why Choose Us Start -->
+
+    <div class="container my-5 py-4">
+
+        <h2 class="text-center fw-bold text-dark mb-5">
+            Why Choose Us
+        </h2>
+
+        <div class="row text-center g-4">
+
+            <div class="col-12 col-md-4">
+
+                <div class="card h-100 p-3 shadow-sm">
+
+                    <h3 class="text-dark">Verified Owners</h3>
+
+                    <p class="text-muted">
+                        Find trusted PG owners.
+                        Enjoy a safe and secure stay.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-12 col-md-4">
+
+                <div class="card h-100 p-3 shadow-sm">
+
+                    <h3 class="text-dark">Meals Included</h3>
+
+                    <p class="text-muted">
+                        Enjoy fresh and healthy meals.
+                        Save time with daily food facilities.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-12 col-md-4">
+
+                <div class="card h-100 p-3 shadow-sm">
+
+                    <h3 class="text-dark">Near Bus Stop</h3>
+
+                    <p class="text-muted">
+                        Choose PGs near bus stops.
+                        Travel easily to your destination.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Why Choose Us End -->
+
+
+    <!-- Enquiry Form Start -->
+
+    <div class="container my-5">
+
+        <div class="col-md-8 mx-auto p-4">
+
+            <h3 class="text-center fw-bold mb-4">
+                PG Enquiry Form
+            </h3>
+
+            <form>
+
+                <div class="mb-3">
+
+                    <label class="form-label">Name</label>
+
+                    <input type="text" class="form-control"
+                        placeholder="Enter your name">
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">Email</label>
+
+                    <input type="email" class="form-control"
+                        placeholder="Enter your email" required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">Select City</label>
+
+                    <select class="form-select">
+
+                        <option selected disabled>Choose your city</option>
+                        <option>Rajkot</option>
+                        <option>Ahmedabad</option>
+                        <option>Surat</option>
+                        <option>Vadodara</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-check mb-3">
+
+                    <input class="form-check-input" type="checkbox" id="agree">
+
+                    <label class="form-check-label" for="agree">
+                        I agree to be contacted
+                    </label>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Enquiry Form End -->
+
+    <!-- Footer Start -->
+
+    <footer class="site-footer text-white mt-5 p-4" id="contact">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12 col-md-4">
+                    <h5>About</h5>
+
+                    <p>Find the best PG accommodation.</p>
+                    <p>Comfortable stay for everyone.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h5>Areas</h5>
+                    <p>Rajkot</p>
+                    <p>Ahmedabad</p>
+
+                </div>
+                <div class="col-12 col-md-4">
+                    <h5>Contact</h5>
+                    <p>Email: stayfinder@gmail.com</p>
+                    <p>Phone: 9876543210</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer End -->
+</body>
+
+</html>

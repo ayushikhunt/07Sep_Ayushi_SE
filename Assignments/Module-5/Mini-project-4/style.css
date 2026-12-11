@@ -1,0 +1,81 @@
+.hero {
+    background-image: url("jym.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 500px;
+    padding: 150px 20px;
+}
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.gym-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.gym-table th,
+.gym-table td {
+    border: 1px solid #ccc;
+    padding: 12px 6px;
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
+.gym-table th {
+    background-color: #152452;
+    color: white;
+}
+
+.gym-table td {
+    background-color: #f2f5fa;
+}
+
+@media (max-width: 400px) {
+    .gym-table th,
+    .gym-table td {
+        font-size: 12px;
+        padding: 8px 3px;
+    }
+}
+.enquiry-title {
+    color: #152452;
+    font-weight: bold;
+}
+
+.enquiry-form {
+    background-color: #eaf2ff;
+    padding: 30px;
+    border: 1px solid #b8d0f5;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.enquiry-form .form-label {
+    color: #152452;
+    font-weight: 600;
+}
+
+.enquiry-form .form-control,
+.enquiry-form .form-select {
+    border: 1px solid #9bb8e8;
+    border-radius: 6px;
+}
+
+.enquiry-form .form-control:focus,
+.enquiry-form .form-select:focus {
+    border-color: #1e40af;
+    box-shadow: 0 0 5px rgba(30, 64, 175, 0.3);
+}
+
+.enquiry-form .btn-primary {
+    background-color: #152452;
+    border-color: #152452;
+}
+
+.enquiry-form .btn-primary:hover {
+    background-color: #1e40af;
+}
